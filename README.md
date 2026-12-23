@@ -27,6 +27,7 @@ Static site served by GitHub Pages. It exists for three reasons:
 | `cdltestprep.html` | CDL Test Prep app page (links to Google Play and cdl-testprep.com). |
 | `cdltestprep-privacy.html` | CDL Test Prep privacy policy (AdMob, Firebase, Google Play, US state privacy rights). |
 | `assets/site.css` | Design of the home page and the Lammat Al-Ma'rifa page (night indigo, lantern gold, zellige lattice). The other app pages keep their own inline styles. |
+| `assets/analytics.js` | Google Analytics 4 (`G-BC9HTBSPLF`), loaded only after the visitor accepts the cookie banner. Every page includes it. |
 | `assets/fonts/` | Self-hosted Reem Kufi (headings) and Readex Pro (text), Arabic and Latin subsets, with their OFL licences. |
 | `assets/mark.svg` | Studio mark and favicon. |
 | `og/` | Link-preview images (1200×630) for Facebook, WhatsApp, TikTok and X. |
