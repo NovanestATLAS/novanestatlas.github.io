@@ -366,3 +366,7 @@ code{background:var(--mist);padding:1px 6px;border-radius:6px;font:.86em/1.6 ui-
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* Card pictures (Home Cost Pulse, CDL Test Prep, Discover Morocco, US Citizenship Test Audio) */
+.app-card-pic{grid-column:1/-1;display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;
+  border-radius:18px;background:rgba(255,255,255,.08);box-shadow:0 0 0 1px rgba(255,255,255,.12)}
